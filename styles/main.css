@@ -44,7 +44,7 @@
     z-index: -1;
 }
 .kctg-container .kctg-small {
-    font-size: 12px;
+    font-size: var(--font-size-12, 12px);
     margin-bottom: 8px;
 }
 .kctg-logo {
@@ -97,7 +97,7 @@
     margin: 8px 0;
     border-collapse: separate;
     border-spacing: 0;
-    font-size: 12px;
+    font-size: var(--font-size-12, 12px);
     background: rgba(0, 0, 0, 0.2);
     border-radius: 4px; 
     overflow: hidden;
@@ -118,7 +118,7 @@ background: linear-gradient(195deg,
     text-transform: uppercase;
     letter-spacing: 1px;
     color: #cfcfcf;
-    font-size: 12px;
+    font-size: var(--font-size-12, 12px);
 }
 .kctg-container td {
     border: none;
@@ -152,7 +152,7 @@ background: linear-gradient(195deg,
     border-radius: 15px;
     font-family: 'Cinzel', serif;
     color: #D3AF37;
-    font-size: 12px;
+    font-size: var(--font-size-12, 12px);
     cursor: pointer;
     transition: all 0.3s ease;
     text-transform: uppercase;
